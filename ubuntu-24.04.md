@@ -2,7 +2,7 @@
 
 Example:
 - Repo = [iroh-lan](https://github.com/rustonbsd/iroh-lan)
-- Branch = dev-tunnel-rewrite
+- Branch = dev-ui
 
 
 ```
@@ -33,7 +33,7 @@ runcmd:
 
   # Clone repo into /root/iroh-lan and checkout target branch
   - /bin/bash -lc "test -d /root/iroh-lan || git clone https://github.com/rustonbsd/iroh-lan.git /root/iroh-lan"
-  - /bin/bash -lc "cd /root/iroh-lan && git fetch --all --tags && git checkout dev-tunnel-rewrite && git pull --ff-only origin dev-tunnel-rewrite"
+  - /bin/bash -lc "cd /root/iroh-lan && git fetch --all --tags && git checkout dev-ui && git pull --ff-only origin dev-ui"
 
   # Build the creator example (debug by default)
   - /bin/bash -lc "source /root/.cargo/env && cd /root/iroh-lan && cargo build --example creator"
